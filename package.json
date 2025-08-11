@@ -1,0 +1,7 @@
+{
+    "name": "javascript-threats-hw-gh",
+    "version": "1.0.0",
+    "dependencies": {
+      "bowserify": "^10.2.1"
+    }
+}
